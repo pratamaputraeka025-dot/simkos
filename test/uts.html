@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Input Output HTML dan PHP</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin: 20px auto;
+            width: 50%;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th {
+            text-align: center;
+        }
+        td {
+            padding: 8px;
+        }
+        input[type=text] {
+            width: 90%;
+            text-align: center;
+        }
+        input[type=submit], input[type=reset] {
+            padding: 5px 10px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<form method="POST" action="nilaiuts.php">
+    <table>
+        <caption><h3>Input Output HTML dan PHP</h3></caption>
+        <tr>
+            <td>Nilai Tugas</td>
+            <td><input type="text" name="nilai_tugas" value="" required></td>
+        </tr>
+        <tr>
+            <td>Nilai Kuis</td>
+            <td><input type="text" name="nilai_kuis" value="" required></td>
+        </tr>
+        <tr>
+            <td>Nilai UTS</td>
+            <td><input type="text" name="nilai_uts" value="" required></td>
+        </tr>
+        <tr>
+            <td>Nilai UAS</td>
+            <td><input type="text" name="nilai_uas" value="" required></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <input type="submit" value="Hitung">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
